@@ -1,4 +1,4 @@
-##  Hey there 👋🏻, I'm Kun!.
+##  Hey there 👋🏻, I'm Malek!.
 
 I'm a full-stack developer working with Django (DRF) and React. I'm currently learning more about Django and React by building small web apps on weekends. 
 
