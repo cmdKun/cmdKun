@@ -1,6 +1,6 @@
 ##  Hey there 👋🏻, I'm Kun!.
 
-I'm a full-stack developer working with Django (DRF) and React. I'm currently learning more about Django and React by building small web apps on weekends. 
+I'm a full-stack web developer working with Django (DRF) and React. I'm currently learning more about Django and React by participating into hackathons and building web apps on weekends.
 
 <h2>Tech Stack</h2>
 <p>
